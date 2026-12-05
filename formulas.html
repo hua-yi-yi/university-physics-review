@@ -55,12 +55,14 @@
     <div class="nav-inner">
       <div>
         <h1>📘 《大学物理》保姆级公式精讲百科（零基础逐字拆解）</h1>
-        <small>涵盖全书 16 个核心公式：大白话原理 + 逐个符号表（含读音/单位）+ 审题关键词 + 手把手分步例题 + 避坑指南</small>
+        <small>涵盖全书 20 个核心公式（含波动光学）：大白话原理 + 逐个符号表（含读音/单位）+ 审题关键词 + 手把手分步例题 + 避坑指南</small>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <a class="btn btn-primary" href="./index.html">⬅️ 返回复习台首页</a>
         <a class="btn" href="./questions.html">📚 51题全题库</a>
         <a class="btn" href="./quiz.html">✏️ 67题随堂练习</a>
+        <a class="btn" href="./exams.html">🏆 往年期末真题</a>
+        <a class="btn" href="./ppt.html">🎞️ PPT专区</a>
         <button class="btn" id="themeBtn">🌙 夜间模式</button>
       </div>
     </div>
@@ -68,13 +70,14 @@
 
   <main>
     <div class="filter-bar" id="chFilters">
-      <button class="chip active" data-ch="all">全部 16 个核心公式</button>
+      <button class="chip active" data-ch="all">全部 20 个核心公式</button>
       <button class="chip" data-ch="2">第二章 流体力学 (3)</button>
       <button class="chip" data-ch="3">第三章 表面现象 (3)</button>
       <button class="chip" data-ch="4">第四章 振动波动 (3)</button>
       <button class="chip" data-ch="5">第五章 静电场 (2)</button>
       <button class="chip" data-ch="6">第六章 稳恒磁场 (3)</button>
       <button class="chip" data-ch="7">第七章 电磁感应 (2)</button>
+      <button class="chip" data-ch="8">第八章 波动光学 (4)</button>
     </div>
 
     <div id="content"></div>
@@ -754,6 +757,158 @@
       "<strong>第 3 步（算数值）</strong>：$0.4^2 - 0.1^2 = 0.16 - 0.01 = 0.15$，前面 $\\frac{1}{2}\\times 0.5\\times 10^{-4}\\times 4\\pi = \\pi\\times 10^{-4}$，相乘得 $1.5\\pi\\times 10^{-5} \\approx \\mathbf{4.71\\times 10^{-5}\\text{ V}}$。"
     ],
     "pitfall": "绕棒中间点转时，<strong>千万不能</strong>写成 $\\frac{1}{2}B\\omega(l_2 - l_1)^2$！一定是平方差 $l_2^2 - l_1^2$！"
+  },
+  {
+    "ch": "8",
+    "chName": "第八章 波动光学（对应学习通第7章）",
+    "name": "17. 杨氏双缝干涉 & 盖玻璃片条纹移动",
+    "eq": "\\Delta x = \\frac{D}{d}\\lambda, \\qquad \\text{盖玻璃片附加光程差：}(n-1)e = k\\lambda",
+    "plain": "两束相干单色光穿过双缝在屏幕上形成<strong>等间距</strong>的明暗条纹（相邻明纹间距 $\\Delta x = \\frac{D}{d}\\lambda$）。如果在其中一条缝上盖一块厚 $e$、折射率 $n$ 的透明玻璃片，这束光走得更慢（光程变长了 $(n-1)e$），整个条纹会向盖玻璃片那一侧平移 $k$ 级！",
+    "symbols": [
+      [
+        "$\\Delta x$",
+        "Δx",
+        "相邻两条明纹（或暗纹）的间距",
+        "$\\text{m}$ 或 $\\text{mm}$",
+        "记住双缝干涉条纹是<strong>等间距</strong>的！"
+      ],
+      [
+        "$D$ / $d$",
+        "D / d",
+        "缝到屏的距离 / 两缝之间的距离",
+        "$\\text{m}$",
+        "$D$ 一般几米，$d$ 一般毫米级"
+      ],
+      [
+        "$\\lambda$",
+        "拉姆达",
+        "单色光在真空中的波长",
+        "$\\text{m}$",
+        "$1\\text{ nm} = 10^{-9}\\text{ m}$，$1\\,\\mu\\text{m} = 10^{-6}\\text{ m}$"
+      ],
+      [
+        "$n, e$",
+        "n, e",
+        "玻璃片折射率 / 厚度",
+        "无, $\\text{m}$",
+        "中央明纹移到原第 $k$ 级明纹处时：$(n-1)e = k\\lambda$"
+      ]
+    ],
+    "when": "看到“杨氏双缝干涉”、“在其中一条缝盖折射率 $n$ 的玻璃片，原第 5 级明纹变中央明纹求厚度”。",
+    "steps": [
+      "<strong>题目（往年期末原题）</strong>：$\\lambda=600\\text{ nm}$，原 $P$ 处为第 5 级明纹，盖上 $n=1.5$ 玻璃片后 $P$ 变中央明纹，求厚度 $e$。",
+      "<strong>第 1 步（套公式）</strong>：$(n-1)e = k\\lambda \\implies (1.5 - 1)e = 5 \\times 600\\text{ nm}$。",
+      "<strong>第 2 步（解出 $e$）</strong>：$0.5 e = 3000\\text{ nm} \\implies e = 6000\\text{ nm} = \\mathbf{6\\,\\mu\\text{m}}$。"
+    ],
+    "pitfall": "若把双缝中的一条缝遮住，就不再是等间距的双缝干涉，而是变成<strong>不等间距的单缝衍射</strong>！"
+  },
+  {
+    "ch": "8",
+    "chName": "第八章 波动光学（对应学习通第7章）",
+    "name": "18. 薄膜干涉与增透膜（必考半波损失！）",
+    "eq": "\\Delta = 2ne + \\text{半波损失} \\quad \\begin{cases} \\text{无/有两次半波损失（}n_1<n_2<n_3\\text{）：增透最小 } e=\\frac{\\lambda}{4n_2} \\\\ \\text{只有一次半波损失（空气中薄膜或 }n_2>n_3\\text{）：反射加强最小 } e=\\frac{\\lambda}{4n_2}\\text{，增透最小 } e=\\frac{\\lambda}{2n_2} \\end{cases}",
+    "plain": "光垂直照到薄膜上，上表面反射一束、下表面反射一束，两束光干涉。<strong>核心口诀（半波损失）</strong>：光从<strong>折射率小</strong>的介质照向<strong>折射率大</strong>的介质反射时，会多出半个波长 $\\frac{\\lambda}{2}$ 的光程差（半波损失）；从大照向小则<strong>没有</strong>！数清楚上下两个反射面一共有几次半波损失，就永远不会错！",
+    "symbols": [
+      [
+        "$n$",
+        "n",
+        "薄膜的折射率",
+        "无",
+        "空气 $n=1$，玻璃约 $1.5$，氟化镁增透膜约 $1.38$"
+      ],
+      [
+        "$e$",
+        "e",
+        "薄膜的厚度",
+        "$\\text{m}$",
+        "垂直入射时往返几何路程是 $2e$，光程是 $2ne$"
+      ],
+      [
+        "$\\Delta$",
+        "Δ",
+        "两束反射光的总光程差",
+        "$\\text{m}$",
+        "反射加强 $\\Delta=k\\lambda$；增透（反射相消）$\\Delta=(2k+1)\\frac{\\lambda}{2}$"
+      ]
+    ],
+    "when": "看到“空气中的透明薄膜使反射光加强最小厚度”、“镜头涂增透膜使能量尽可能多透过”。",
+    "steps": [
+      "<strong>例 1（空气中薄膜反射加强）</strong>：空气(1)→膜($n$)→空气(1)，只有上表面有 1 次半波损失：$\\Delta = 2ne + \\frac{\\lambda}{2} = \\lambda \\implies e_{\\min} = \\mathbf{\\frac{\\lambda}{4n}}$。",
+      "<strong>例 2（往年期末原题）</strong>：空气(1)→膜(1.8)→玻璃(1.5) 求增透（反射相消）：只有上表面有 1 次半波损失，相消条件 $2n_2 e + \\frac{\\lambda}{2} = \\frac{3\\lambda}{2} \\implies e_{\\min} = \\mathbf{\\frac{\\lambda}{2n_2}}$。"
+    ],
+    "pitfall": "看到“增透膜”千万别死背 $\\frac{\\lambda}{4n}$！一定要先比较三个折射率 $n_1, n_2, n_3$ 的大小，数清有 1 次还是 2 次半波损失！"
+  },
+  {
+    "ch": "8",
+    "chName": "第八章 波动光学（对应学习通第7章）",
+    "name": "19. 单缝夫琅禾费衍射（中央明纹宽度 & 半波带）",
+    "eq": "\\text{中央明纹宽度：}\\Delta x_0 = \\frac{2f\\lambda}{a}, \\qquad \\text{明纹半波带数：}2k+1,\\quad \\text{暗纹：}2k",
+    "plain": "平行光穿过一条宽为 $a$ 的窄缝，经焦距为 $f$ 的透镜聚焦在屏上，正中间会有一条<strong>特别亮且最宽的中央明纹</strong>，它的宽度是旁边其他明纹宽度的 <strong>2 倍</strong>！狭缝越窄（$a$ 越小），衍射越明显，中央明纹越宽。",
+    "symbols": [
+      [
+        "$\\Delta x_0$",
+        "Δx0",
+        "中央明纹的线宽度（两第一级暗纹之间距离）",
+        "$\\text{m}$ 或 $\\text{mm}$",
+        "注意分子上有个 <strong>2</strong>！"
+      ],
+      [
+        "$f$",
+        "f",
+        "薄透镜焦距（即缝到屏的距离）",
+        "$\\text{m}$",
+        "注意把 $100\\text{ cm}$ 换成 $1.0\\text{ m}$"
+      ],
+      [
+        "$a$",
+        "a",
+        "单缝的宽度",
+        "$\\text{m}$",
+        "注意把 $1\\text{ mm}$ 换成 $10^{-3}\\text{ m}$"
+      ]
+    ],
+    "when": "看到“平行光垂直入射单缝，经焦距 $f$ 透镜聚焦，求中央明纹宽度”或“第 $k$ 级明纹分成几个半波带”。",
+    "steps": [
+      "<strong>题目（往年期末原题）</strong>：$\\lambda=600\\text{ nm}$，$a=1\\text{ mm}$，$f=100\\text{ cm}=1\\text{ m}$，求中央明纹宽度。",
+      "<strong>直接代入公式</strong>：$\\Delta x_0 = \\frac{2\\times 1\\times 600\\times 10^{-9}}{10^{-3}} = 1.2\\times 10^{-3}\\text{ m} = \\mathbf{1.2\\text{ mm}}$。"
+    ],
+    "pitfall": "第 $k$ 级<strong>明纹</strong>对应奇数个半波带（$2k+1$，如第 2 级明纹是 $5$ 个）；第 $k$ 级<strong>暗纹</strong>对应偶数个半波带（$2k$）！"
+  },
+  {
+    "ch": "8",
+    "chName": "第八章 波动光学（对应学习通第7章）",
+    "name": "20. 光的偏振：马吕斯定律 & 布儒斯特定律",
+    "eq": "\\text{自然光过第1片：}I_1 = \\frac{1}{2}I_0, \\qquad \\text{马吕斯定律：}I_2 = I_1\\cos^2\\alpha, \\qquad \\text{布儒斯特角：}\\tan i_0 = \\frac{n_2}{n_1}",
+    "plain": "① 只有<strong>横波</strong>（光波）才有偏振现象，声波（纵波）没有偏振！<br/>② 自然光振动方向四面八方都有，穿过第 1 个偏振片后光强直接<strong>砍半</strong>变成 $\\frac{1}{2}I_0$；再穿过夹角为 $\\alpha$ 的第 2 个偏振片，光强再乘以 $\\cos^2\\alpha$！<br/>③ 当自然光以特殊角度（布儒斯特角 $i_0$）斜射到玻璃/水面时，反射光会变成<strong>完全线偏振光</strong>，此时 $\\tan i_0 = n$！",
+    "symbols": [
+      [
+        "$I_0$",
+        "I0",
+        "入射自然光的光强",
+        "无",
+        "过第一片偏振片立刻变 $\\frac{1}{2}I_0$"
+      ],
+      [
+        "$\\alpha$",
+        "阿尔法",
+        "两偏振片偏振化方向的夹角",
+        "度",
+        "记住 $\\cos^2 45^\\circ = \\frac{1}{2}$，$\\cos^2 30^\\circ = \\frac{3}{4}$，$\\cos^2 60^\\circ = \\frac{1}{4}$"
+      ],
+      [
+        "$i_0$",
+        "i0",
+        "起偏角（布儒斯特角）",
+        "度",
+        "空气射入折射率为 $n$ 的介质时：$\\tan i_0 = n$"
+      ]
+    ],
+    "when": "看到“自然光垂直通过两个夹角为 $\\alpha$ 的偏振片求光强”或“反射光为完全线偏振光求折射率”。",
+    "steps": [
+      "<strong>例 1（马吕斯定律）</strong>：光强 $I_0$ 的自然光过两片夹角 $45^\\circ$ 的偏振片 $\\Rightarrow$ $I = \\frac{1}{2}I_0\\cos^2 45^\\circ = \\frac{1}{2}I_0\\times\\frac{1}{2} = \\mathbf{\\frac{1}{4}I_0}$。",
+      "<strong>例 2（布儒斯特定律）</strong>：入射角 $60^\\circ$ 时反射光为完全线偏振光 $\\Rightarrow$ 折射率 $n = \\tan 60^\\circ = \\mathbf{\\sqrt{3} \\approx 1.732}$。"
+    ],
+    "pitfall": "自然光过两个偏振片，千万别忘了第一片要先乘 <strong>$\\frac{1}{2}$</strong>，而且后面是 $\\cos^2\\alpha$（有<strong>平方</strong>）！"
   }
 ];
 

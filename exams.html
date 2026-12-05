@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《大学物理》河南科技大学往年期末真题全解（100分完整试卷）</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <style>
+    :root {
+      --bg: #f1f5f9; --surface: #ffffff; --surface-2: #f8fafc; --text: #0f172a;
+      --muted: #475569; --border: #e2e8f0; --primary: #2563eb; --primary-soft: #eff6ff;
+      --success: #16a34a; --success-soft: #f0fdf4; --warn: #d97706; --warn-soft: #fffbeb;
+      --danger: #dc2626; --danger-soft: #fef2f2; --shadow: 0 2px 10px rgba(15,23,42,0.06);
+    }
+    body.dark {
+      --bg: #0f172a; --surface: #1e293b; --surface-2: #0f172a; --text: #f1f5f9;
+      --muted: #94a3b8; --border: #334155; --primary: #60a5fa; --primary-soft: rgba(59,130,246,0.16);
+      --success: #4ade80; --success-soft: rgba(34,197,94,0.14); --warn: #fbbf24; --warn-soft: rgba(245,158,11,0.14);
+      --danger: #f87171; --danger-soft: rgba(239,68,68,0.14); --shadow: 0 2px 12px rgba(0,0,0,0.35);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    header { position: sticky; top: 0; z-index: 50; background: var(--surface); border-bottom: 1px solid var(--border); box-shadow: var(--shadow); }
+    .nav-inner { max-width: 1080px; margin: 0 auto; padding: 12px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .nav-inner h1 { margin: 0; font-size: 16.5px; }
+    .nav-inner small { color: var(--muted); font-size: 12px; }
+    .btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 6px 12px; border-radius: 7px; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+    .btn:hover { border-color: var(--primary); color: var(--primary); }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-primary:hover { color: #fff; opacity: 0.92; }
+    main { max-width: 1080px; margin: 18px auto 60px auto; padding: 0 18px; }
+    .banner { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 18px 22px; margin-bottom: 16px; }
+    .banner h2 { margin: 0 0 6px 0; font-size: 18px; }
+    .banner p { margin: 0; font-size: 13.5px; opacity: 0.92; }
+    .notice { background: var(--warn-soft); border-left: 4px solid var(--warn); border-radius: 8px; padding: 10px 14px; margin-bottom: 16px; font-size: 13px; }
+    .sec-head { font-size: 16px; font-weight: 700; color: var(--primary); margin: 22px 0 10px 0; padding-bottom: 5px; border-bottom: 2px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 15px 18px; margin-bottom: 12px; box-shadow: var(--shadow); }
+    .q-text { font-size: 14.5px; font-weight: 600; margin-bottom: 10px; }
+    .opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 7px; margin-bottom: 10px; }
+    .opt { text-align: left; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 8px 12px; border-radius: 8px; font-size: 13.5px; cursor: pointer; }
+    .opt:hover { border-color: var(--primary); }
+    .opt.right { border-color: var(--success); background: var(--success-soft); font-weight: 700; }
+    .opt.wrong { border-color: var(--danger); background: var(--danger-soft); color: var(--danger); }
+    .ans-box { display: none; margin-top: 10px; padding: 10px 14px; border-radius: 8px; background: var(--success-soft); border-left: 4px solid var(--success); font-size: 13.5px; }
+    .ans-box.open { display: block; }
+    .badge { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; font-weight: 600; background: var(--primary-soft); color: var(--primary); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <div>
+        <h1>🏆 《大学物理》往年期末真题全解（100 分完整试卷）</h1>
+        <small>来源：学习通「期中期末考试 → 期末考试往年试题」（河南科技大学《大学物理》期末试卷 A + 官方答案 + 保姆级解析）</small>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a class="btn btn-primary" href="./index.html">⬅️ 返回复习台首页</a>
+        <a class="btn" href="./ppt.html">🎞️ 课程PPT专区</a>
+        <a class="btn" href="./formulas.html">📘 保姆级公式</a>
+        <button class="btn" id="revealAllBtn">👁️ 一键展开全部答案</button>
+        <button class="btn" id="themeBtn">🌙 夜间模式</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="banner">
+      <h2>🎯 河南科技大学 2016–2017 学年第二学期期末试卷（满分 100 分）</h2>
+      <p>你会惊喜地发现：<strong>填空第 2/5/8 题、计算第 5/6 题几乎全是咱们作业和随堂练习的原题！</strong> 吃透这份真题卷，期末基本就稳了。</p>
+    </div>
+
+    <div class="notice">
+      <strong>📌 关于本学期《2026-2027-1 软件学院大学物理期中测试》：</strong>已检查学习通「考试」栏，该试卷教师设置了 <code>本试卷考后不允许查看</code>，系统屏蔽了题目与答案页面，因此本页重点整理了完整的往年期末真题试卷（选择题 + 填空题 + 4 道计算大题）。
+    </div>
+
+    <div class="sec-head"><span>一、选择题（每题 3 分，共 30 分 · 点击选项即时判卷）</span><span class="badge" id="choiceScore">已答 0/10 · 得分 0/30</span></div>
+    <div id="choiceRoot"></div>
+
+    <div class="sec-head"><span>二、填空题（每空 3 分，共 30 分 · 先自测再点看答案）</span><span class="badge">共 10 空</span></div>
+    <div id="fillRoot"></div>
+
+    <div class="sec-head"><span>三 ~ 六、计算大题（每题 10 分，共 40 分 · 必考压轴模板）</span><span class="badge">共 4 题</span></div>
+    <div id="calcRoot"></div>
+  </main>
+
+  <script>
+    const EXAM_CHOICE = [
+  {
+    "n": 1,
+    "ans": "D",
+    "q": "光在真空中和介质中传播时，正确的描述是（ ）",
+    "opts": [
+      "A. 波长不变，介质中的波速减小",
+      "B. 介质中的波长变短，波速不变",
+      "C. 介质中的频率减小，波速不变",
+      "D. 频率不变，介质中的波速减小"
+    ],
+    "exp": "<strong>零基础必背结论：</strong>光从真空进入折射率为 $n$ 的介质时，<strong>频率 $\\nu$ 永远不变</strong>（只由光源决定）；波速变小为 $v = c/n$，波长也变短为 $\\lambda = \\lambda_0/n$。选 <strong>D</strong>。"
+  },
+  {
+    "n": 2,
+    "ans": "A",
+    "q": "大气压强为 $P_0$，则一半径为 $R$ 肥皂泡内空气的压强为（ ）",
+    "opts": [
+      "A. $P_0 + 4\\alpha/R$",
+      "B. $P_0 + 2\\alpha/R$",
+      "C. $P_0 - 4\\alpha/R$",
+      "D. $P_0 - 2\\alpha/R$"
+    ],
+    "exp": "<strong>送分原题：</strong>肥皂泡有<strong>内外 2 个球面</strong>，附加压强 $\\Delta p = \\frac{4\\alpha}{R}$，泡内压强大，故 $P_{\\text{内}} = P_0 + \\frac{4\\alpha}{R}$。选 <strong>A</strong>。"
+  },
+  {
+    "n": 3,
+    "ans": "C",
+    "q": "法拉第电磁感应定律表明：（ ）",
+    "opts": [
+      "A. 磁通量变化越大，感应电动势越大",
+      "B. 磁通量变化越小，感应电动势越大",
+      "C. 磁通量变化越快，感应电动势越大",
+      "D. 磁通量变化越慢，感应电动势越大"
+    ],
+    "exp": "法拉第定律 $\\mathcal{E} = -\\frac{d\\Phi}{dt}$，感应电动势大小取决于磁通量的<strong>变化率（变化快慢）</strong>，而不是变化量的大小。选 <strong>C</strong>。"
+  },
+  {
+    "n": 4,
+    "ans": "B",
+    "q": "下列说法不正确的有：（ ）",
+    "opts": [
+      "A. 磁感线都是闭合曲线",
+      "B. 电场线都是有头有尾的曲线",
+      "C. 在没有电荷的地方电场线不能相交",
+      "D. 磁感线不能相交"
+    ],
+    "exp": "<strong>概念细节：</strong><strong>静电场</strong>的电场线有头有尾，但<strong>涡旋电场（感生电场）</strong>的电场线是<strong>闭合曲线</strong>，所以说“电场线<strong>都是</strong>有头有尾”是错的！选 <strong>B</strong>。"
+  },
+  {
+    "n": 5,
+    "ans": "A",
+    "q": "波长为 $600\\text{ nm}$ 的平行光线垂直入射宽为 $1\\text{ mm}$ 的狭缝，缝后有焦距 $f=100\\text{ cm}$ 的薄透镜将光线聚焦于屏上，则中央明纹的宽度等于（ ）",
+    "opts": [
+      "A. $1.2\\text{ mm}$",
+      "B. $6\\text{ mm}$",
+      "C. $0.6\\text{ mm}$",
+      "D. $12\\text{ mm}$"
+    ],
+    "exp": "<strong>单缝衍射中央明纹宽度必背公式：</strong>$$\\Delta x_0 = \\frac{2f\\lambda}{a} = \\frac{2\\times 1.0\\text{ m}\\times 600\\times 10^{-9}\\text{ m}}{1\\times 10^{-3}\\text{ m}} = 1.2\\times 10^{-3}\\text{ m} = \\mathbf{1.2\\text{ mm}}$$选 <strong>A</strong>。"
+  },
+  {
+    "n": 6,
+    "ans": "C",
+    "q": "一列机械波在 $t$ 时刻的波形曲线如图 1（$a, c, e$ 处于平衡位置，$b$ 在波谷，$d$ 在波峰），则该时刻<strong>能量为最大值</strong>的媒质质元的位置是：（ ）",
+    "opts": [
+      "A. $o, b, d$",
+      "B. $o, d$",
+      "C. $a, c, e$",
+      "D. $b, d$"
+    ],
+    "exp": "<strong>波动能量超级易错点！</strong>和单个弹簧振子不同，行波中质元的动能和形变势能<strong>同相位变化</strong>：在<strong>平衡位置（$a, c, e$）</strong>速度最大且形变坡度最大，动能和势能<strong>同时达到最大</strong>，总能量最大！在波峰波谷（$b, d$）总能量反而为 0！选 <strong>C</strong>。"
+  },
+  {
+    "n": 7,
+    "ans": "B",
+    "q": "一束光强为 $I_0$ 的自然光垂直穿过两个偏振片，两偏振片偏振化方向成 $45^\\circ$ 角，不计反射吸收，则穿过两个偏振片后的光强 $I$ 为（ ）",
+    "opts": [
+      "A. $\\sqrt{2}I_0/4$",
+      "B. $I_0/4$",
+      "C. $I_0/2$",
+      "D. $\\sqrt{2}I_0/2$"
+    ],
+    "exp": "<strong>马吕斯定律两步算：</strong>① 自然光过第一个偏振片光强减半：$I_1 = \\frac{1}{2}I_0$；② 再过夹角 $45^\\circ$ 的第二个偏振片：$I_2 = I_1\\cos^2 45^\\circ = \\frac{1}{2}I_0 \\times \\frac{1}{2} = \\mathbf{\\frac{1}{4}I_0}$。选 <strong>B</strong>。"
+  },
+  {
+    "n": 8,
+    "ans": "C",
+    "q": "两根直导线 $ab$ 和 $cd$ 沿半径方向接到截面处处相等的铁环上（夹角 $120^\\circ$），稳恒电流 $I$ 从 $a$ 流入从 $d$ 流出，逆时针闭合路径 $L$ 绕铁环内圈穿过电流支路，则 $\\oint_L \\vec{B}\\cdot d\\vec{l}$ 等于（ ）",
+    "opts": [
+      "A. $-\\mu_0 I$",
+      "B. $\\mu_0 I/3$",
+      "C. $-\\mu_0 I/3$",
+      "D. $2\\mu_0 I/3$"
+    ],
+    "exp": "<strong>安培环路定理 + 并联分流：</strong>铁环被 $120^\\circ$ 分成 $1/3$ 圆弧和 $2/3$ 圆弧并联，电阻比 $1:2 \\implies$ 电流比 $2:1$（短弧分得 $\\frac{2}{3}I$，长弧分得 $\\frac{1}{3}I$）。闭合路径 $L$ 仅包围了长弧（电流 $\\frac{1}{3}I$ 且与右手绕向相反），故积分 $= \\mathbf{-\\mu_0 I/3}$。选 <strong>C</strong>。"
+  },
+  {
+    "n": 9,
+    "ans": "B",
+    "q": "用波长 $\\lambda=600\\text{ nm}$ 的单色光做杨氏双缝实验，在光屏 $P$ 处产生第 5 级明纹极大；现将折射率 $n=1.5$ 的薄玻璃片盖在其中一条缝上，此时 $P$ 处变成中央明纹位置，则此玻璃片厚度为（ ）",
+    "opts": [
+      "A. $5\\,\\mu\\text{m}$",
+      "B. $6\\,\\mu\\text{m}$",
+      "C. $7\\,\\mu\\text{m}$",
+      "D. $8\\,\\mu\\text{m}$"
+    ],
+    "exp": "<strong>插玻璃片光程差公式：</strong>盖上厚度 $e$、折射率 $n$ 的玻璃片后附加光程差为 $(n-1)e$。条纹移动 $k=5$ 级，故 $(n-1)e = k\\lambda \\implies e = \\frac{5\\times 600\\text{ nm}}{1.5 - 1} = \\frac{3000}{0.5}\\text{ nm} = 6000\\text{ nm} = \\mathbf{6\\,\\mu\\text{m}}$。选 <strong>B</strong>。"
+  },
+  {
+    "n": 10,
+    "ans": "D",
+    "q": "分振动方程分别为 $y_1 = 5\\cos(50\\pi t)$ 和 $y_2 = 5\\cos(50\\pi t + \\pi/2)$，则它们的合振动表达式为：（ ）",
+    "opts": [
+      "A. $y=7\\cos(50\\pi t+0.25\\pi)$",
+      "B. $y=5\\sqrt{2}\\cos(50\\pi t)$",
+      "C. $y=5\\cos(50\\pi t+\\arctan 7)$",
+      "D. $y=5\\sqrt{2}\\cos(50\\pi t+\\pi/4)$"
+    ],
+    "exp": "两振动同频、等振幅（$A_1=A_2=5$）且初相差 $\\frac{\\pi}{2}$（互相垂直），由勾股定理合振幅 $A = \\sqrt{5^2+5^2} = 5\\sqrt{2}$，合初相在两者正中间 $\\frac{0 + \\pi/2}{2} = \\frac{\\pi}{4}$。选 <strong>D</strong>。"
+  }
+];
+    const EXAM_FILL = [
+  [
+    1,
+    "一个大管同时与三个直径相同的小管相连接。大小管直径之比 $2:1$，水在大管中流速为 $20\\text{ cm/s}$，那么小管中的流速为 ______。",
+    "$26.7\\text{ cm/s}$（即 $\\frac{80}{3}\\text{ cm/s}$）",
+    "直径比 $2:1 \\implies$ 截面积比 $S_{\\text{大}}:S_{\\text{小}} = 4:1$。由连续性方程 $S_{\\text{大}} v_{\\text{大}} = 3 S_{\\text{小}} v_{\\text{小}} \\implies 4\\times 20 = 3 v_{\\text{小}} \\implies v_{\\text{小}} = \\frac{80}{3} \\approx 26.7\\text{ cm/s}$。"
+  ],
+  [
+    2,
+    "装满水的容器侧壁距水面下 $0.2\\text{ m}$ 处有一面积 $1.0\\times 10^{-4}\\text{ m}^2$ 的小孔，则小孔出流速度是 ______（$g=10\\text{ m/s}^2$）。",
+    "$2\\text{ m/s}$",
+    "<strong>学习通作业 2.8 原题！</strong>托里拆利公式 $v = \\sqrt{2gh} = \\sqrt{2\\times 10\\times 0.2} = 2\\text{ m/s}$。"
+  ],
+  [
+    3,
+    "单色平行光垂直照射单缝，在夫琅禾费单缝衍射的第 2 级明纹方向上，单缝处的波阵面可以分为 ______ 个半波带。",
+    "$5$",
+    "单缝衍射明纹条件：$a\\sin\\theta = (2k+1)\\frac{\\lambda}{2}$，半波带数 $= 2k+1$。第 2 级明纹 $k=2 \\implies 2\\times 2 + 1 = 5$ 个半波带（暗纹为偶数 $2k$）。"
+  ],
+  [
+    4,
+    "P 型半导体（载流子为正电荷）沿 $+x$ 方向通电流，$+z$ 方向加均匀磁场 $\\vec{B}$（$A$ 在 $+y$ 侧、$C$ 在 $-y$ 侧），则霍尔电势差 $U_A$ ______ $U_C$（填 $>$、$=$ 或 $<$）。",
+    "$<$",
+    "载流子带正电，速度 $\\vec{v}$ 沿 $+x$，$\\vec{B}$ 沿 $+z$，由右手定则 $\\vec{v}\\times\\vec{B}$ 指向 <strong>$-y$ 侧（$C$ 侧）</strong>！正电荷堆积在 $C$ 侧，故 $U_C > U_A$，即 $U_A < U_C$。"
+  ],
+  [
+    5,
+    "半径为 $R$ 的均匀带电圆环，线电荷密度为 $\\lambda$，取无穷远为电势零点，则圆心处的电势为 ______。",
+    "$\\frac{\\lambda}{2\\varepsilon_0}$",
+    "<strong>学习通作业 5-18 原题！</strong>$U = \\frac{\\lambda\\cdot 2\\pi R}{4\\pi\\varepsilon_0 R} = \\frac{\\lambda}{2\\varepsilon_0}$。"
+  ],
+  [
+    6,
+    "折射率 $n_1=1.5$ 的玻璃上有一层折射率 $n_2=1.8$ 的薄膜，波长为 $\\lambda$ 的单色光从空气垂直照射，要使尽可能多的能量透过薄膜（增透），薄膜最小厚度为 ______。",
+    "$\\frac{\\lambda}{2n_2}$（即 $\\frac{\\lambda}{3.6}$ 或 $\\frac{5\\lambda}{18}$）",
+    "<strong>半波损失防坑！</strong>$n_{\\text{空}}(1) < n_2(1.8) > n_1(1.5)$：上表面（空气→膜）有半波损失，下表面（膜→玻璃）无半波损失！故反射光光程差 $\\Delta = 2n_2 e + \\frac{\\lambda}{2}$。要增透即反射光<strong>干涉相消</strong>：$\\Delta = (2k+1)\\frac{\\lambda}{2} \\implies 2n_2 e = k\\lambda$，取最小 $k=1$ 得 $e_{\\min} = \\frac{\\lambda}{2n_2}$！"
+  ],
+  [
+    7,
+    "自然光以 $60^\\circ$ 入射角从空气照射到某介质交界面时，反射光为完全线偏振光，则该介质折射率为 ______。",
+    "$\\tan 60^\\circ = \\sqrt{3} \\approx 1.732$",
+    "<strong>布儒斯特定律：</strong>$\\tan i_0 = \\frac{n_2}{n_1} \\implies n = \\tan 60^\\circ = \\sqrt{3}$。"
+  ],
+  [
+    8,
+    "弹簧振子做简谐振动，振幅为 $A$，则在位移 $y = A/2$ 处动能与总能量的比值 $E_k / E$ 为 ______。",
+    "$\\frac{3}{4}$",
+    "<strong>随堂练习第 40 题原题！</strong>$E_p/E = (1/2)^2 = 1/4 \\implies E_k/E = 1 - 1/4 = 3/4$。"
+  ],
+  [
+    9,
+    "稳恒磁场的安培环路定理 $\\oint_L \\vec{B}\\cdot d\\vec{l} = \\mu_0 \\sum I_i$ 反映了磁场是 ______。",
+    "非保守场（或有旋场）",
+    "静电场环路积分为 0（保守场）；磁场环路积分不为 0，说明磁场是<strong>非保守场（有旋场）</strong>。"
+  ],
+  [
+    10,
+    "均匀磁场中做切割磁感线运动的导体棒两端产生电势差形成电源，该电源内部的非静电力是 ______。",
+    "洛伦兹力的一个分力（或洛伦兹力）",
+    "动生电动势的非静电力来源于自由电子随棒运动所受的<strong>洛伦兹力</strong>。"
+  ]
+];
+    const EXAM_CALC = [
+  {
+    "n": "三（10 分）",
+    "tag": "静电场 · 高斯定理 + 电势积分",
+    "q": "一半径为 $R$、电荷量为 $Q$ 的均匀带电球面，设无穷远处为电势零点。求：(1) 运用高斯定理求球面内、外的场强分布；(2) 利用电场强度线积分法求球面内外的电势分布。",
+    "ans": "(1) $r < R$ 时 $E = 0$；$r \\ge R$ 时 $E = \\frac{Q}{4\\pi\\varepsilon_0 r^2}$。(2) $r > R$ 时 $U = \\frac{Q}{4\\pi\\varepsilon_0 r}$；$r \\le R$ 时 $U = \\frac{Q}{4\\pi\\varepsilon_0 R}$。",
+    "sol": "<ol><li><strong>(1) 高斯定理求场强：</strong>球对称性，取半径为 $r$ 的同心高斯球面：$\\oint \\vec{E}\\cdot d\\vec{S} = E\\cdot 4\\pi r^2 = \\frac{\\sum q_{\\text{内}}}{\\varepsilon_0}$。<ul><li>球内（$r < R$）：$\\sum q_{\\text{内}} = 0 \\implies \\mathbf{E = 0}$；</li><li>球外（$r \\ge R$）：$\\sum q_{\\text{内}} = Q \\implies \\mathbf{E = \\frac{Q}{4\\pi\\varepsilon_0 r^2}}$（径向向外）。</li></ul></li><li><strong>(2) 场强线积分求电势（$U_P = \\int_P^\\infty \\vec{E}\\cdot d\\vec{r}$）：</strong><ul><li>球外（$r > R$）：$U = \\int_r^\\infty \\frac{Q}{4\\pi\\varepsilon_0 r^2}\\,dr = \\mathbf{\\frac{Q}{4\\pi\\varepsilon_0 r}}$；</li><li>球内（$r \\le R$）：拆成 $[r, R]$ 和 $[R, \\infty)$ 两段，球内 $E=0$ 第一段积分为 0，故球内处处等势：$U = 0 + \\int_R^\\infty \\frac{Q}{4\\pi\\varepsilon_0 r^2}\\,dr = \\mathbf{\\frac{Q}{4\\pi\\varepsilon_0 R}}$。</li></ul></li></ol>"
+  },
+  {
+    "n": "四（10 分）",
+    "tag": "稳恒磁场 · 矩形框各边安培力",
+    "q": "无限长载流导线通向上电流 $I_1$，右侧共面放置矩形线框 $ABCD$（顺时针电流 $I_2$），$AD、BC$ 边平行导线长 $b$，$AB=CD=a$，$AD$ 离导线距离为 $c$。求：(1) $AD$ 边所受安培力；(2) $AB$ 边所受安培力。",
+    "ans": "(1) $F_{AD} = \\frac{\\mu_0 I_1 I_2 b}{2\\pi c}$，方向向左；(2) $F_{AB} = \\frac{\\mu_0 I_1 I_2}{2\\pi}\\ln\\frac{c+a}{c}$，方向向下（若 $AB$ 电流向右则向上，按原卷电流沿 $A\\to D\\to C\\to B\\to A$，$BA$ 向左故受力向下）。",
+    "sol": "<ol><li><strong>(1) $AD$ 边受力：</strong>$AD$ 边处处距直导线距离相等（均为 $c$），当地磁场 $B_1 = \\frac{\\mu_0 I_1}{2\\pi c}$（垂直纸面向里）。直接相乘：$$F_{AD} = I_2 b B_1 = \\mathbf{\\frac{\\mu_0 I_1 I_2 b}{2\\pi c}}$$（与 $I_1$ 同向相吸，方向<strong>向左</strong>）。</li><li><strong>(2) $AB$ 边受力（磁场不均匀必须积分！）：</strong>在距直导线 $x \\in [c, c+a]$ 处取微元 $dx$，受力 $dF = I_2 B(x)\\,dx = \\frac{\\mu_0 I_1 I_2}{2\\pi x}\\,dx$，积分得：$$F_{AB} = \\int_c^{c+a}\\frac{\\mu_0 I_1 I_2}{2\\pi x}\\,dx = \\mathbf{\\frac{\\mu_0 I_1 I_2}{2\\pi}\\ln\\frac{c+a}{c}}$$（由左手定则判方向：原卷标明电流 $B\\to A$ 向左、磁场向里，受力<strong>向下</strong>）。</li></ol>"
+  },
+  {
+    "n": "五（10 分）",
+    "tag": "磁通量 + 感生电动势（作业 6-14 & 7-17 结合原题！）",
+    "q": "载有向上电流 $I$ 的无限长直导线一侧有共面等腰直角三角形回路 $MNO$，$MN$ 边平行导线相距 $a$，$MN = MO = a$。求：(1) 通过此回路的磁通量；(2) 若电流按 $I = I_0\\sin(\\omega t)$ 变化，求任意时刻回路中的感应电动势。",
+    "ans": "(1) $\\Phi = \\frac{\\mu_0 I a}{2\\pi}(2\\ln 2 - 1)$；(2) $\\mathcal{E} = -\\frac{\\mu_0 I_0 \\omega a}{2\\pi}(2\\ln 2 - 1)\\cos(\\omega t)$。",
+    "sol": "<ol><li><strong>(1) 磁通量积分（就是你第 6 章第 1 题原题！）：</strong>在 $r\\in[a, 2a]$ 取竖直窄条 $dS = (2a-r)\\,dr$：$$\\Phi = \\int_a^{2a}\\frac{\\mu_0 I}{2\\pi r}(2a-r)\\,dr = \\mathbf{\\frac{\\mu_0 I a}{2\\pi}(2\\ln 2 - 1)}$$</li><li><strong>(2) 法拉第定律对 $t$ 求导：</strong>把 $I = I_0\\sin(\\omega t)$ 代入上式再对 $t$ 求导（记住 $(\\sin\\omega t)' = \\omega\\cos\\omega t$）：$$\\mathcal{E} = -\\frac{d\\Phi}{dt} = \\mathbf{-\\frac{\\mu_0 I_0 \\omega a}{2\\pi}(2\\ln 2 - 1)\\cos(\\omega t)}$$</li></ol>"
+  },
+  {
+    "n": "六（10 分）",
+    "tag": "波动方程 + 质点位移与速度（作业 4-28 同类原题！）",
+    "q": "一平面简谐波以波速 $u=200\\text{ m/s}$ 沿 $+x$ 方向传播，$t=0$ 时刻波形：振幅 $A=0.02\\text{ m}$，波长 $\\lambda=4\\text{ m}$，$x=0$ 处 $y=0$，$x=1\\text{ m}$ 为波峰 $+0.02\\text{ m}$。求：(1) $O$ 点振动方程与波动方程；(2) $t=0.1\\text{ s}, x=10\\text{ m}$ 处质点的位移和振动速度。",
+    "ans": "(1) $y_O(t)=0.02\\cos(100\\pi t+\\frac{\\pi}{2})\\text{ m}$；$y(x,t)=0.02\\cos[100\\pi(t-\\frac{x}{200})+\\frac{\\pi}{2}]\\text{ m}$。(2) $y = 0$，$v = 2\\pi\\text{ m/s}$。",
+    "sol": "<ol><li><strong>(1) 求基本量与方程：</strong>$T = \\frac{\\lambda}{u} = \\frac{4}{200} = 0.02\\text{ s}$，$\\omega = \\frac{2\\pi}{T} = 100\\pi\\text{ rad/s}$。波向右传，“上坡下、下坡上”，$O$ 点在上坡段故 $v_0 < 0$（选上半圆），初相 $\\varphi_0 = +\\frac{\\pi}{2}$。故 $y_O(t) = 0.02\\cos(100\\pi t + \\frac{\\pi}{2})\\text{ m}$；将 $t$ 换为 $t - x/200$ 得波动方程：$$y(x,t) = \\mathbf{0.02\\cos\\left[100\\pi\\left(t - \\frac{x}{200}\\right) + \\frac{\\pi}{2}\\right]\\text{ m}}$$</li><li><strong>(2) 代入 $x=10\\text{ m}$ 和 $t=0.1\\text{ s}$：</strong>先代 $x=10$ 得 $y(10,t) = 0.02\\cos(100\\pi t - 5\\pi + \\frac{\\pi}{2}) = 0.02\\cos(100\\pi t - \\frac{\\pi}{2})$；对 $t$ 求导得速度 $v = -2\\pi\\sin(100\\pi t - \\frac{\\pi}{2})$。再代 $t=0.1\\text{ s}$：$$y = 0.02\\cos\\left(10\\pi - \\frac{\\pi}{2}\\right) = \\mathbf{0}, \\qquad v = -2\\pi\\sin\\left(10\\pi - \\frac{\\pi}{2}\\right) = \\mathbf{2\\pi\\text{ m/s}}$$</li></ol>"
+  }
+];
+
+    let dark = JSON.parse(localStorage.getItem('u_physics_review_state_v1') || '{"dark":false}').dark;
+    let picked = {};
+    let revealAll = false;
+
+    function renderMath(el) {
+      if (window.renderMathInElement) {
+        renderMathInElement(el, {
+          delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
+          throwOnError: false
+        });
+      }
+    }
+
+    function renderAll() {
+      // 1. Choice
+      const cr = document.getElementById('choiceRoot');
+      let ansCnt = 0, score = 0;
+      cr.innerHTML = EXAM_CHOICE.map(c => {
+        const u = picked[c.n] || '';
+        if (u) { ansCnt++; if (u === c.ans) score += 3; }
+        const show = !!u || revealAll;
+        const opts = c.opts.map((o, i) => {
+          const L = String.fromCharCode(65 + i);
+          let cls = 'opt';
+          if (show) {
+            if (L === c.ans) cls += ' right';
+            else if (L === u) cls += ' wrong';
+          }
+          return `<button class="${cls}" onclick="pick(${c.n},'${L}')">${o}</button>`;
+        }).join('');
+        return `
+          <div class="card">
+            <div class="q-text">${c.n}. ${c.q}</div>
+            <div class="opts">${opts}</div>
+            <button class="btn" onclick="document.getElementById('cexp-${c.n}').classList.toggle('open')">🎯 答案与解析</button>
+            <div class="ans-box ${show ? 'open' : ''}" id="cexp-${c.n}">
+              <strong>官方答案：${c.ans}</strong><br/>${c.exp}
+            </div>
+          </div>`;
+      }).join('');
+      document.getElementById('choiceScore').textContent = `已答 ${ansCnt}/10 · 得分 ${score}/30`;
+
+      // 2. Fill
+      const fr = document.getElementById('fillRoot');
+      fr.innerHTML = EXAM_FILL.map(f => `
+        <div class="card">
+          <div class="q-text">${f[0]}. ${f[1]}</div>
+          <button class="btn btn-primary" onclick="document.getElementById('fexp-${f[0]}').classList.toggle('open')">🎯 查看标准答案与解析</button>
+          <div class="ans-box ${revealAll ? 'open' : ''}" id="fexp-${f[0]}">
+            <strong>官方标准答案：</strong>${f[2]}<br/><strong>【零基础解析】</strong>${f[3]}
+          </div>
+        </div>
+      `).join('');
+
+      // 3. Calc
+      const kr = document.getElementById('calcRoot');
+      kr.innerHTML = EXAM_CALC.map((k, idx) => `
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;">
+            <strong style="color:var(--primary);font-size:15px;">第 ${k.n} 题</strong>
+            <span class="badge">${k.tag}</span>
+          </div>
+          <div class="q-text">${k.q}</div>
+          <button class="btn btn-primary" onclick="document.getElementById('kexp-${idx}').classList.toggle('open')">📖 展开官方解答与保姆级解析</button>
+          <div class="ans-box ${revealAll ? 'open' : ''}" id="kexp-${idx}">
+            <strong>🎯 标准答案：</strong>${k.ans}<br/><hr style="border:none;border-top:1px dashed var(--border);margin:8px 0;"/>
+            <strong>【分步详解】</strong>${k.sol}
+          </div>
+        </div>
+      `).join('');
+
+      renderMath(document.body);
+    }
+
+    window.pick = (n, L) => { picked[n] = L; renderAll(); };
+
+    document.getElementById('revealAllBtn').addEventListener('click', (e) => {
+      revealAll = !revealAll;
+      e.target.textContent = revealAll ? '🙈 一键隐藏全部答案' : '👁️ 一键展开全部答案';
+      renderAll();
+    });
+
+    document.getElementById('themeBtn').addEventListener('click', () => {
+      dark = !dark;
+      document.body.classList.toggle('dark', dark);
+      document.getElementById('themeBtn').textContent = dark ? '☀️ 日间模式' : '🌙 夜间模式';
+      const st = JSON.parse(localStorage.getItem('u_physics_review_state_v1') || '{}');
+      st.dark = dark;
+      localStorage.setItem('u_physics_review_state_v1', JSON.stringify(st));
+    });
+
+    window.addEventListener('load', () => {
+      if (dark) {
+        document.body.classList.add('dark');
+        document.getElementById('themeBtn').textContent = '☀️ 日间模式';
+      }
+      renderAll();
+    });
+  </script>
+</body>
+</html>

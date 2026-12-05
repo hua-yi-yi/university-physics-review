@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>《大学物理》67 道随堂练习交互刷题库</title>
+  <title>《大学物理》74 道随堂与波动光学交互刷题库</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
@@ -67,13 +67,15 @@
   <header>
     <div class="nav-inner">
       <div>
-        <h1>✏️ 《大学物理》67 道随堂练习交互刷题库</h1>
+        <h1>✏️ 《大学物理》74 道随堂与波动光学交互刷题库</h1>
         <small>完整提取自学习通全部 67 次随堂练习（58 单选 + 9 多选）· 点击选项即时判卷 + 零基础解析</small>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <a class="btn btn-primary" href="./index.html">⬅️ 返回复习台首页</a>
         <a class="btn" href="./formulas.html">📘 保姆级公式</a>
         <a class="btn" href="./questions.html">📚 51道计算大题</a>
+        <a class="btn" href="./exams.html">🏆 往年期末真题</a>
+        <a class="btn" href="./ppt.html">🎞️ PPT专区</a>
         <button class="btn" id="themeBtn">🌙 夜间模式</button>
       </div>
     </div>
@@ -84,7 +86,7 @@
       <div class="prog-wrap">
         <div class="prog-row">
           <span>🎯 随堂练习刷题进度（本地自动保存）</span>
-          <span id="progText">已答 0 / 67 · 答对 0 题</span>
+          <span id="progText">已答 0 / 74 · 答对 0 题</span>
         </div>
         <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
       </div>
@@ -97,13 +99,13 @@
     <div class="filter-bar">
       <div class="filter-row">
         <div class="chips" id="modeFilters">
-          <button class="chip active" data-mode="all">全部 (67)</button>
-          <button class="chip" data-mode="class_wrong">❌ 课堂曾做错 (7)</button>
+          <button class="chip active" data-mode="all">全部 (74)</button>
+          <button class="chip" data-mode="class_wrong">❌ 课堂/测验曾错 (8)</button>
           <button class="chip" data-mode="class_unsub">⬜ 课堂未提交 (18)</button>
           <button class="chip" data-mode="starred">⭐ 我的错题本</button>
           <button class="chip" data-mode="unanswered">📝 本次未做</button>
         </div>
-        <span id="countInfo" style="font-size:12.5px;color:var(--muted);font-weight:600;">当前显示：67 题</span>
+        <span id="countInfo" style="font-size:12.5px;color:var(--muted);font-weight:600;">当前显示：74 题</span>
       </div>
       <div class="filter-row">
         <div class="chips" id="chFilters">
@@ -114,6 +116,7 @@
           <button class="chip" data-ch="5">第五章 静电场 (12)</button>
           <button class="chip" data-ch="6">第六章 稳恒磁场 (12)</button>
           <button class="chip" data-ch="7">第七章 电磁感应 (7)</button>
+          <button class="chip" data-ch="8">第八章 波动光学 (7)</button>
         </div>
       </div>
     </div>
@@ -1172,6 +1175,118 @@
       "C. 载流螺线管中电流增大"
     ],
     "exp": "感应磁场与原磁场<strong>同向</strong> $\\implies$ 由“增反减同”说明穿过线圈的原磁通量正在<strong>减少</strong>，只有将螺线管<strong>离开线圈</strong>才能使磁通量减少。选 <strong>B</strong>。"
+  },
+  {
+    "id": "Q8-1",
+    "ch": "8",
+    "date": "波动光学单元测试",
+    "type": "单选",
+    "ans": "B",
+    "mine": "B",
+    "q": "用某单色光做光的双缝干涉实验，能在光屏上观察到干涉条纹。若把其中一条缝遮住，则在光屏上（ ）",
+    "opts": [
+      "A. 有等间距的明暗相间的条纹",
+      "B. 有不等间距的明暗相间的条纹",
+      "C. 只有一条亮条纹",
+      "D. 没有任何条纹"
+    ],
+    "exp": "把其中一条缝遮住后，双缝干涉变成<strong>单缝衍射</strong>，中央明纹最宽、两侧明纹较窄，故出现<strong>不等间距</strong>的明暗相间条纹。选 <strong>B</strong>。"
+  },
+  {
+    "id": "Q8-2",
+    "ch": "8",
+    "date": "波动光学单元测试",
+    "type": "单选",
+    "ans": "D",
+    "mine": "D",
+    "q": "一束波长为 $\\lambda$ 的单色光由空气垂直入射到折射率为 $n$ 的透明薄膜上，透明薄膜放在空气中，要使反射光得到干涉加强，则薄膜最小的厚度为（ ）",
+    "opts": [
+      "A. $\\lambda/4$",
+      "B. $\\lambda/2$",
+      "C. $\\lambda/(2n)$",
+      "D. $\\lambda/(4n)$"
+    ],
+    "exp": "空气(1)→膜($n$)→空气(1)，只有上表面有 1 次半波损失，总光程差 $\\Delta = 2ne + \\frac{\\lambda}{2}$。加强条件 $\\Delta = k\\lambda$，取最小 $k=1$ 得 $2ne = \\frac{\\lambda}{2} \\implies e_{\\min} = \\mathbf{\\frac{\\lambda}{4n}}$。选 <strong>D</strong>。"
+  },
+  {
+    "id": "Q8-3",
+    "ch": "8",
+    "date": "波动光学单元测试",
+    "type": "单选",
+    "ans": "A",
+    "mine": "A",
+    "q": "下列关于光波和声波的说法正确的是（ ）",
+    "opts": [
+      "A. 光波和声波前者是横波，后者是纵波",
+      "B. 声波和光波在真空中传播速度相等",
+      "C. 光波和声波从空气射入水中时，光波和声波的波速都变小",
+      "D. 光波和声波都能发生反射、干涉和偏振现象"
+    ],
+    "exp": "光波是电磁横波（能偏振、真空中传播最快、进水变慢）；声波在空气中是机械纵波（不能在真空传播、无偏振、进水反而变快）。只有 <strong>A</strong> 对！"
+  },
+  {
+    "id": "Q8-4",
+    "ch": "8",
+    "date": "波动光学单元测试",
+    "type": "单选",
+    "ans": "B",
+    "mine": "B",
+    "q": "点光源照射一个障碍物，在屏上所成的阴影的边缘部分模糊不清，产生的原因是（ ）",
+    "opts": [
+      "A. 光的干涉",
+      "B. 光的衍射",
+      "C. 光的反射",
+      "D. 光的折射"
+    ],
+    "exp": "光绕过障碍物边缘偏离直线传播进入几何阴影区的现象叫做<strong>光的衍射</strong>。选 <strong>B</strong>。"
+  },
+  {
+    "id": "Q8-5",
+    "ch": "8",
+    "date": "波动光学单元测试",
+    "type": "单选",
+    "ans": "D",
+    "mine": "D",
+    "q": "下列说法中正确的是（ ）",
+    "opts": [
+      "A. 不同频率的机械波在同一种介质中的传播速度一定不相同",
+      "B. 只有机械波才能产生多普勒效应，光波不能产生多普勒效应",
+      "C. 麦克斯韦预言并用实验证实了电磁波的存在",
+      "D. 在照相机镜头上涂一层氟化镁，可以增透所需要的光，这是利用光的干涉原理"
+    ],
+    "exp": "A 错（机械波波速只取决于介质）；B 错（光波也有多普勒效应）；C 错（麦克斯韦预言、<strong>赫兹</strong>用实验证实）；D 对（镜头增透膜利用薄膜干涉相消反射光）。选 <strong>D</strong>。"
+  },
+  {
+    "id": "Q8-6",
+    "ch": "8",
+    "date": "波动光学单元测试",
+    "type": "单选",
+    "ans": "C",
+    "mine": "A",
+    "q": "关于四种光学实验图样（甲：单缝衍射；乙：双缝干涉；丙：劈尖干涉检查工件平整性；丁：泊松亮斑衍射），下列说法<strong>不正确</strong>的是（ ）",
+    "opts": [
+      "A. 图丁是衍射图样",
+      "B. 图乙是研究光的干涉",
+      "C. 图丙是利用光的偏振",
+      "D. 图甲是研究光的衍射"
+    ],
+    "exp": "<strong>⚠️ 单元测试唯一错题（你拿了 95 分就错这一道！）：</strong>图丙是<strong>劈尖干涉</strong>（利用等厚干涉条纹检查工件表面平整度），不是利用光的偏振！选 <strong>C</strong>。"
+  },
+  {
+    "id": "Q8-7",
+    "ch": "8",
+    "date": "波动光学单元练习",
+    "type": "单选",
+    "ans": "C",
+    "mine": "C",
+    "q": "在双缝干涉实验中，两条缝的宽度原来是相等的，若其中一缝的宽度略变窄（缝中心位置不变），则（ ）",
+    "opts": [
+      "A. 干涉条纹的间距变宽",
+      "B. 干涉条纹的间距变窄",
+      "C. 干涉条纹的间距不变，但原极小处的强度不再为零",
+      "D. 不再发生干涉现象"
+    ],
+    "exp": "缝中心间距 $d$ 没变，所以条纹间距 $\\Delta x = \\frac{D}{d}\\lambda$ <strong>不变</strong>；但一缝变窄导致两束光振幅不再相等，相消时无法完全抵消为 0，故原暗纹极小处光强不再为零。选 <strong>C</strong>。"
   }
 ];
     const STORE_KEY = 'u_physics_quiz_state_v1';

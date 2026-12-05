@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《大学物理》老师课件 PPT 专区</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <style>
+    :root {
+      --bg: #f1f5f9; --surface: #ffffff; --surface-2: #f8fafc; --text: #0f172a;
+      --muted: #475569; --border: #e2e8f0; --primary: #2563eb; --primary-soft: #eff6ff;
+      --warn: #d97706; --warn-soft: #fffbeb; --shadow: 0 2px 10px rgba(15,23,42,0.06);
+    }
+    body.dark {
+      --bg: #0f172a; --surface: #1e293b; --surface-2: #0f172a; --text: #f1f5f9;
+      --muted: #94a3b8; --border: #334155; --primary: #60a5fa; --primary-soft: rgba(59,130,246,0.16);
+      --warn: #fbbf24; --warn-soft: rgba(245,158,11,0.14); --shadow: 0 2px 12px rgba(0,0,0,0.35);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    header { position: sticky; top: 0; z-index: 50; background: var(--surface); border-bottom: 1px solid var(--border); box-shadow: var(--shadow); }
+    .nav-inner { max-width: 1080px; margin: 0 auto; padding: 12px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .nav-inner h1 { margin: 0; font-size: 16.5px; }
+    .nav-inner small { color: var(--muted); font-size: 12px; }
+    .btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 6px 12px; border-radius: 7px; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+    .btn:hover { border-color: var(--primary); color: var(--primary); }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-primary:hover { color: #fff; opacity: 0.92; }
+    main { max-width: 1080px; margin: 18px auto 60px auto; padding: 0 18px; }
+    .notice { background: var(--warn-soft); border-left: 4px solid var(--warn); border-radius: 10px; padding: 12px 16px; margin-bottom: 18px; font-size: 13.5px; }
+    .cat-title { font-size: 16px; font-weight: 700; color: var(--primary); margin: 20px 0 10px 0; padding-bottom: 5px; border-bottom: 2px solid var(--border); }
+    .ppt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; }
+    .ppt-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 15px 17px; box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    .ppt-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .ppt-name { font-weight: 700; font-size: 14.5px; word-break: break-all; }
+    .badge { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; font-weight: 600; background: var(--primary-soft); color: var(--primary); white-space: nowrap; }
+    .ppt-focus { font-size: 13px; color: var(--muted); background: var(--surface-2); padding: 8px 10px; border-radius: 6px; }
+    .ppt-foot { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <div>
+        <h1>🎞️ 《大学物理》课程 PPT 课件专区</h1>
+        <small>单独整理全套 11 份课程官方 PPT（含每份核心考点提炼与学习通原文件直链）</small>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a class="btn btn-primary" href="./index.html">⬅️ 返回复习台首页</a>
+        <a class="btn" href="./exams.html">🏆 往年期末真题</a>
+        <a class="btn" href="./quiz.html">✏️ 随堂与光学刷题</a>
+        <button class="btn" id="themeBtn">🌙 夜间模式</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="notice">
+      <strong>📌 关于老师发在「学习通群聊」里的新 PPT：</strong><br/>
+      学习通网页版（<code>i.chaoxing.com</code>）没有开放“群聊”入口（仅手机/桌面端学习通 App 内可见），因此暂时无法从网页端直接拉取群聊文件。<br/>
+      👉 <strong>如何秒加进来：</strong>在学习通 App 群聊里点开新 PPT → 转发到微信/保存到电脑 → 把文件直接发给我，我会立刻把群聊新 PPT 的核心考点提炼并单独置顶到本页最上方！<br/>
+      <em>提示：下方「学习通下载」按钮需在已登录学习通的浏览器中打开。</em>
+    </div>
+
+    <div id="pptRoot"></div>
+  </main>
+
+  <script>
+    const PPTS = [
+  {
+    "cat": "主干课件（大学物理C课件 · 全套 8 份）",
+    "items": [
+      {
+        "ch": "绪论",
+        "name": "绪论.pptx",
+        "size": "1 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184212&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "课程框架、国际单位制（SI 7 个基本单位，注意电流 A 是基本单位、库仑 C 是导出单位）、矢量运算基础。"
+      },
+      {
+        "ch": "流体力学",
+        "name": "大学物理C第三章-流体力学基础-2020.ppt",
+        "size": "8 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184186&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "理想流体、定常流动、连续性方程 $S_1v_1=S_2v_2$、伯努利方程、托里拆利公式、牛顿黏滞定律与泊肃叶流阻。"
+      },
+      {
+        "ch": "表面现象",
+        "name": "大学物理C第四章-液体的表面现象-2020.ppt",
+        "size": "3 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184189&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "表面张力方向（与液面相切）、表面能 $W=\\alpha\\Delta S$、拉普拉斯附加压强（肥皂泡 $\\frac{4\\alpha}{r}$ vs 液滴 $\\frac{2\\alpha}{r}$）、毛细现象。"
+      },
+      {
+        "ch": "静电场",
+        "name": "第7章-静电场-2019R.ppt",
+        "size": "7 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184193&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "库仑定律、场强微元积分（直棒/半圆环）、电通量与高斯定理（有源场）、同心球壳/无限大平板、电势标量叠加（保守场）。"
+      },
+      {
+        "ch": "稳恒磁场",
+        "name": "第9章--稳恒磁场-2020.ppt",
+        "size": "6 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184200&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "毕奥-萨伐尔定律（直导线/圆弧分段叠加）、磁场高斯定理（闭合面通量为0）、安培环路定理（长直圆柱）、洛伦兹力/霍尔效应、安培力。"
+      },
+      {
+        "ch": "电磁感应",
+        "name": "第10章--电磁感应定律-2020.ppt",
+        "size": "3 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184203&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "法拉第电磁感应定律 $\\mathcal{E}=-d\\Phi/dt$、楞次定律、动生电动势（平动/旋转棒）、涡旋电场（变化磁场激发）、自感与互感。"
+      },
+      {
+        "ch": "振动波动",
+        "name": "第11章_振动与波动2020.ppt",
+        "size": "4 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184208&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "简谐振动方程与旋转矢量法、振动能量、同频同向合成、平面简谐波方程、波的干涉（消音器）与驻波。"
+      },
+      {
+        "ch": "波动光学",
+        "name": "第12章--波动光学.ppt",
+        "size": "4 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184211&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "杨氏双缝干涉、薄膜干涉（增透/增反膜、劈尖干涉）、单缝夫琅禾费衍射（中央明纹宽度）、光栅衍射、偏振与马吕斯定律。"
+      }
+    ]
+  },
+  {
+    "cat": "补充专题课件（郝世明文件夹 · 3 份）",
+    "items": [
+      {
+        "ch": "绪论",
+        "name": "0绪论2022-动医.pptx",
+        "size": "1 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184223&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "2022 修订版绪论课件。"
+      },
+      {
+        "ch": "流体力学",
+        "name": "3-1大学物理C第三章-流体力学基础-1.ppt",
+        "size": "2 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184216&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "流体力学基础前半部分（理想流体与连续性方程）。"
+      },
+      {
+        "ch": "流体力学",
+        "name": "3-2大学物理C第三章-流体力学基础-2-伯努利.ppt",
+        "size": "5 MB",
+        "author": "郝世明",
+        "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184220&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
+        "focus": "伯努利方程专题精讲与应用例题。"
+      }
+    ]
+  }
+];
+    let dark = JSON.parse(localStorage.getItem('u_physics_review_state_v1') || '{"dark":false}').dark;
+
+    function render() {
+      const root = document.getElementById('pptRoot');
+      root.innerHTML = PPTS.map(group => `
+        <div class="cat-title">📂 ${group.cat}</div>
+        <div class="ppt-grid">
+          ${group.items.map(it => `
+            <div class="ppt-card">
+              <div>
+                <div class="ppt-top">
+                  <span class="ppt-name">📊 ${it.name}</span>
+                  <span class="badge">${it.ch}</span>
+                </div>
+                <div class="ppt-focus" style="margin-top:8px;"><strong>核心内容：</strong>${it.focus}</div>
+              </div>
+              <div class="ppt-foot">
+                <span>大小：${it.size} · 上传者：${it.author}</span>
+                <a class="btn btn-primary" href="${it.dl}" target="_blank">⬇️ 学习通下载</a>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `).join('');
+      if (window.renderMathInElement) {
+        renderMathInElement(root, {
+          delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
+          throwOnError: false
+        });
+      }
+    }
+
+    document.getElementById('themeBtn').addEventListener('click', () => {
+      dark = !dark;
+      document.body.classList.toggle('dark', dark);
+      document.getElementById('themeBtn').textContent = dark ? '☀️ 日间模式' : '🌙 夜间模式';
+      const st = JSON.parse(localStorage.getItem('u_physics_review_state_v1') || '{}');
+      st.dark = dark;
+      localStorage.setItem('u_physics_review_state_v1', JSON.stringify(st));
+    });
+
+    window.addEventListener('load', () => {
+      if (dark) {
+        document.body.classList.add('dark');
+        document.getElementById('themeBtn').textContent = '☀️ 日间模式';
+      }
+      render();
+    });
+  </script>
+</body>
+</html>
