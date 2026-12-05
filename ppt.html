@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>《大学物理》老师课件 PPT 专区</title>
+  <title>《大学物理》老师最新期末总结 PPT 与手写必考点专区</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
@@ -11,26 +11,38 @@
     :root {
       --bg: #f1f5f9; --surface: #ffffff; --surface-2: #f8fafc; --text: #0f172a;
       --muted: #475569; --border: #e2e8f0; --primary: #2563eb; --primary-soft: #eff6ff;
+      --danger: #dc2626; --danger-soft: #fef2f2; --success: #16a34a; --success-soft: #f0fdf4;
       --warn: #d97706; --warn-soft: #fffbeb; --shadow: 0 2px 10px rgba(15,23,42,0.06);
     }
     body.dark {
       --bg: #0f172a; --surface: #1e293b; --surface-2: #0f172a; --text: #f1f5f9;
       --muted: #94a3b8; --border: #334155; --primary: #60a5fa; --primary-soft: rgba(59,130,246,0.16);
+      --danger: #f87171; --danger-soft: rgba(239,68,68,0.14); --success: #4ade80; --success-soft: rgba(34,197,94,0.14);
       --warn: #fbbf24; --warn-soft: rgba(245,158,11,0.14); --shadow: 0 2px 12px rgba(0,0,0,0.35);
     }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
     header { position: sticky; top: 0; z-index: 50; background: var(--surface); border-bottom: 1px solid var(--border); box-shadow: var(--shadow); }
-    .nav-inner { max-width: 1080px; margin: 0 auto; padding: 12px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .nav-inner { max-width: 1100px; margin: 0 auto; padding: 12px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
     .nav-inner h1 { margin: 0; font-size: 16.5px; }
     .nav-inner small { color: var(--muted); font-size: 12px; }
     .btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 6px 12px; border-radius: 7px; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
     .btn:hover { border-color: var(--primary); color: var(--primary); }
     .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
     .btn-primary:hover { color: #fff; opacity: 0.92; }
-    main { max-width: 1080px; margin: 18px auto 60px auto; padding: 0 18px; }
-    .notice { background: var(--warn-soft); border-left: 4px solid var(--warn); border-radius: 10px; padding: 12px 16px; margin-bottom: 18px; font-size: 13.5px; }
-    .cat-title { font-size: 16px; font-weight: 700; color: var(--primary); margin: 20px 0 10px 0; padding-bottom: 5px; border-bottom: 2px solid var(--border); }
+    .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+    .btn-danger:hover { color: #fff; opacity: 0.92; }
+    main { max-width: 1100px; margin: 18px auto 60px auto; padding: 0 18px; }
+    .hero { background: linear-gradient(135deg, #991b1b, #dc2626 55%, #ea580c); color: #fff; border-radius: 14px; padding: 20px 24px; margin-bottom: 18px; box-shadow: var(--shadow); }
+    .hero h2 { margin: 0 0 6px 0; font-size: 18px; }
+    .hero p { margin: 0 0 12px 0; font-size: 13.5px; opacity: 0.95; }
+    .cat-title { font-size: 16px; font-weight: 700; color: var(--primary); margin: 22px 0 12px 0; padding-bottom: 5px; border-bottom: 2px solid var(--border); }
+    .kp-card { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--danger); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; font-size: 13.8px; box-shadow: var(--shadow); }
+    .kp-card strong.ch { color: var(--danger); font-size: 14.5px; display: block; margin-bottom: 4px; }
+    .notes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    .note-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+    .note-card img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+    .note-cap { padding: 9px 12px; font-size: 13px; font-weight: 700; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .ppt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; }
     .ppt-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 15px 17px; box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
     .ppt-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
@@ -38,39 +50,175 @@
     .badge { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; font-weight: 600; background: var(--primary-soft); color: var(--primary); white-space: nowrap; }
     .ppt-focus { font-size: 13px; color: var(--muted); background: var(--surface-2); padding: 8px 10px; border-radius: 6px; }
     .ppt-foot { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); }
+    .slide-list { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px; }
+    .slide-item { padding: 8px 0; border-bottom: 1px dashed var(--border); font-size: 13.5px; }
+    .slide-item:last-child { border-bottom: none; }
+    .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.88); z-index: 200; align-items: center; justify-content: center; padding: 16px; }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 8px; }
   </style>
 </head>
 <body>
   <header>
     <div class="nav-inner">
       <div>
-        <h1>🎞️ 《大学物理》课程 PPT 课件专区</h1>
-        <small>单独整理全套 11 份课程官方 PPT（含每份核心考点提炼与学习通原文件直链）</small>
+        <h1>🎞️ 《大学物理》老师期末总结 PPT 与手写必考点专区</h1>
+        <small>置顶：杨艳老师 12 月 4 日群聊最新发放 86 页总结 PPT + 5 张亲笔手写必考总图（高清摆正可放大）</small>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <a class="btn btn-primary" href="./index.html">⬅️ 返回复习台首页</a>
         <a class="btn" href="./exams.html">🏆 往年期末真题</a>
-        <a class="btn" href="./quiz.html">✏️ 随堂与光学刷题</a>
+        <a class="btn" href="./quiz.html">✏️ 74题选择刷题</a>
+        <a class="btn" href="./formulas.html">📘 20个保姆级公式</a>
         <button class="btn" id="themeBtn">🌙 夜间模式</button>
       </div>
     </div>
   </header>
 
   <main>
-    <div class="notice">
-      <strong>📌 关于老师发在「学习通群聊」里的新 PPT：</strong><br/>
-      学习通网页版（<code>i.chaoxing.com</code>）没有开放“群聊”入口（仅手机/桌面端学习通 App 内可见），因此暂时无法从网页端直接拉取群聊文件。<br/>
-      👉 <strong>如何秒加进来：</strong>在学习通 App 群聊里点开新 PPT → 转发到微信/保存到电脑 → 把文件直接发给我，我会立刻把群聊新 PPT 的核心考点提炼并单独置顶到本页最上方！<br/>
-      <em>提示：下方「学习通下载」按钮需在已登录学习通的浏览器中打开。</em>
+    <div class="hero">
+      <h2>🔥 老师群聊最新发放（12 月 4 日 · 期末划重点最高优先级！）</h2>
+      <p>包含杨艳老师整理的 <strong>《大学物理-知识点总结.pptx》（86 页，14.2 MB）</strong> 与 <strong>5 张亲笔手写全书必考公式总图</strong>，已直接托管到本站，平板无需登录学习通即可直接看图和下载！</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a class="btn" style="background:#fff;color:#991b1b;border:none;" href="./teacher-notes/大学物理-知识点总结.pptx" download="大学物理-知识点总结.pptx">⬇️ 直接下载 86 页《大学物理-知识点总结.pptx》</a>
+        <a class="btn" style="background:rgba(255,255,255,0.18);color:#fff;border-color:rgba(255,255,255,0.4);" href="#notesSection">🖼️ 直达 5 张老师手写总图</a>
+      </div>
     </div>
 
-    <div id="pptRoot"></div>
+    <div class="cat-title">📌 一、老师 12 月 4 日手写总图 + 86 页 PPT 核心划重点提炼（第 2~8 章全覆盖）</div>
+    <div id="kpRoot"></div>
+
+    <div class="cat-title" id="notesSection">🖼️ 二、杨艳老师 5 张亲笔手写必考总图（已自动摆正 · 点击图片全屏高清放大）</div>
+    <div class="notes-grid" id="notesRoot"></div>
+
+    <div class="cat-title">📝 三、86 页《大学物理-知识点总结.pptx》文字考点与原例题摘录</div>
+    <div class="slide-list" id="slideRoot"></div>
+
+    <div id="oldPptRoot"></div>
   </main>
 
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lbImg" src="" alt="全屏预览" />
+  </div>
+
   <script>
-    const PPTS = [
+    const KEY_POINTS = [
+  [
+    "第二章 流体力学基础",
+    "理想流体（绝对不可压缩、无黏滞性，气体液体都可作理想流体）；定常流动（流速与时间无关）；连续性原理 $v_1S_1 = v_2S_2 + v_3S_3$；伯努利方程三大适用条件（理想流体、定常流动、同一流线）；<strong>黏性流体伯努利方程</strong> $p_1+\\frac{1}{2}\\rho v_1^2+\\rho gh_1 = p_2+\\frac{1}{2}\\rho v_2^2+\\rho gh_2 + W$（$W$ 为内摩擦力引起的机械能损耗）；<strong>雷诺数（填空考点）</strong>作为层流与湍流判据。"
+  ],
+  [
+    "第三章 液体的表面现象",
+    "表面张力 $F = \\alpha l$；表面能 $A = \\Delta S\\cdot\\alpha$；拉普拉斯附加压强 $p_s = \\frac{2\\alpha}{R}$（肥皂泡 $p_C - p_A = \\frac{4\\alpha}{R}$）；接触角 $\\theta < \\frac{\\pi}{2}$ 润湿、$\\theta > \\frac{\\pi}{2}$ 不润湿；毛细高度 $h = \\frac{2\\alpha\\cos\\theta}{r\\rho g}$。"
+  ],
+  [
+    "第四章 振动与波动",
+    "简谐振动方程 $y = A\\cos(\\omega t + \\varphi)$，$T = \\frac{2\\pi}{\\omega}$，$v = y'$，$a = y''$；能量 $E = E_k + E_p = \\frac{1}{2}kA^2$；同频同向合成公式；波动方程 $y = A\\cos[\\omega(t - \\frac{x}{u}) + \\varphi]$；<strong>老师重点标注：行波平衡位置处，动能与势能同时达到最大；波峰波谷处同时为 0！</strong>"
+  ],
+  [
+    "第五章 静电场",
+    "库仑定律、场强 $E = F/q_0$；<strong>高斯定理</strong> $\\Phi_e = \\oint \\vec{E}\\cdot d\\vec{S} = \\frac{\\sum q_{\\text{内}}}{\\varepsilon_0}$（说明静电场为<strong>有源场</strong>）；<strong>环路定理</strong> $\\oint \\vec{E}\\cdot d\\vec{l} = 0$（说明静电场是<strong>保守场</strong>）；电势 $U_a = \\int_a^\\infty \\vec{E}\\cdot d\\vec{l}$，电势能 $W_a = qU_a$。"
+  ],
+  [
+    "第六章 稳恒磁场",
+    "$B = \\frac{F}{qv\\sin\\theta}$；<strong>磁场高斯定理</strong> $\\oint \\vec{B}\\cdot d\\vec{S} = 0$（说明磁场是<strong>无源场</strong>）；毕奥-萨伐尔定律（无限长 $\\frac{\\mu_0 I}{2\\pi r}$、半无限长 $\\frac{\\mu_0 I}{4\\pi r}$、延长线 $B=0$、圆弧 $\\frac{\\mu_0 I}{2R}\\cdot\\frac{\\theta}{2\\pi}$）；<strong>安培环路定理</strong> $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 \\sum(\\pm I_{\\text{内}})$（说明磁场是<strong>非保守场/涡旋场</strong>）；洛伦兹力 $\\vec{F}=q\\vec{v}\\times\\vec{B}$；安培力 $\\vec{F}=\\int I\\,d\\vec{l}\\times\\vec{B}$。"
+  ],
+  [
+    "第七章 电磁感应",
+    "楞次定律（增反减同）；法拉第定律 $\\mathcal{E}_i = -\\frac{d\\Phi_m}{dt}$；动生电动势 $\\mathcal{E} = \\int (\\vec{v}\\times\\vec{B})\\cdot d\\vec{l}$；<strong>PPT 重点判断题：感生（涡旋）电场的电场线是闭合曲线！</strong>"
+  ],
+  [
+    "第八章 波动光学",
+    "<strong>可见光波长：400–760 nm</strong>；<strong>光强 $I \\propto E_0^2$</strong>；杨氏双缝 $\\Delta x = \\frac{D}{d}\\lambda$；薄膜光程差 $\\delta = 2ne + \\delta_0$（光疏→光密反射有半波损失 $\\frac{\\lambda}{2}$）；单缝衍射中央明纹宽度 $2\\frac{f}{a}\\lambda$（第 4 级暗纹对应 8 个半波带）；马吕斯定律 $I = I_0\\cos^2\\alpha$（自然光过第1片 $I_0/2$）；布儒斯特定律 $\\tan i_0 = \\frac{n_2}{n_1}$ 且 <strong>$i_0 + \\gamma = \\frac{\\pi}{2}$（90°）</strong>（PPT 例题：入射角 $30^\\circ$ 为起偏角 $\\Rightarrow$ 折射角 $60^\\circ$！）。"
+  ]
+];
+    const NOTES = [
   {
-    "cat": "主干课件（大学物理C课件 · 全套 8 份）",
+    "img": "./teacher-notes/note_01_ch2_ch3.jpg",
+    "title": "手写总图 1：第2章 流体力学 + 第3章 表面现象（上半）"
+  },
+  {
+    "img": "./teacher-notes/note_02_ch3_ch4.jpg",
+    "title": "手写总图 2：第3章 毛细现象 + 第4章 简谐振动"
+  },
+  {
+    "img": "./teacher-notes/note_03_ch4_ch5_ch6.jpg",
+    "title": "手写总图 3：第4章 波动 + 第5章 静电场 + 第6章 磁场（上半）"
+  },
+  {
+    "img": "./teacher-notes/note_04_ch6_ch7_ch8.jpg",
+    "title": "手写总图 4：第6章 磁场（下半）+ 第7章 电磁感应 + 第8章 光学（上半）"
+  },
+  {
+    "img": "./teacher-notes/note_05_ch8_optics.jpg",
+    "title": "手写总图 5：第8章 波动光学全公式（干涉/衍射/偏振）"
+  }
+];
+    const SLIDES = [
+  {
+    "slide": 3,
+    "text": "第二章 流体力学基础 1.理想流体的定义及特征( 选择题和判断题的考点 )： 流体 ---气体和液体统称为流体。 理想流体 ---绝对 不可压缩、没有粘滞性 的流体。 例如:判断题:只有液体才可以看做理想流体，气体不能看做理想流体。 例如:判断题:定常流动指流体流经各个地方时速度都相同的流动。 2.什么是定常流动( 选择题和判断题的考点 ) 定常（稳定）流动： 流速与时间无关。"
+  },
+  {
+    "slide": 4,
+    "text": "例如:水平放置的流管内通有理想流体，在流管上有 A 、 B 两点，已知 A 点处流管的横截面积是 B 点处横截面积的 4 倍，且 A 点处流体的速度为 2.0 m/s ，则 B 点处流体的流速为 __m/s 。 答案: 8 例如:"
+  },
+  {
+    "slide": 5,
+    "text": "例如:课后练习题 2-9 理想流体的伯努利方程适用的条件是 , , . 定常流动 理想流体 同一 流线"
+  },
+  {
+    "slide": 7,
+    "text": "在装满水的容器侧壁上开一小孔,若小孔距离液面0.8m，则从小孔中流出的水流速度为 __ m/s(容器的横戒面积远大于小孔面积，重力加速度g取10m/s?)。 答案: 4"
+  },
+  {
+    "slide": 9,
+    "text": "7. 雷诺数（ 填空题的考点 ） 用雷诺数 作为层流与湍流的指标判据："
+  },
+  {
+    "slide": 14,
+    "text": "表面张力所产生的附加压强为： —— 拉普拉斯公式 公式对于凸、凹的球形液面都是适用的。 球形液面附加压强与表面张力系数成正比，与球面半径 R 成反比。 R 越小，附加压强越大； R 越大，附加压强越小。 凸形液面液体内压强 凹形液面液体内压强"
+  },
+  {
+    "slide": 15,
+    "text": "球膜内部压强大于外部压强，内外压强差为："
+  },
+  {
+    "slide": 16,
+    "text": "球膜内部压强大于外部压强，内外压强差为："
+  },
+  {
+    "slide": 18,
+    "text": "润湿管壁的液体在毛细管中上升（或下降）的高度与液体的表面张力系数成正比，与毛细管的截面半径成反比。 在完全润湿或完全不润湿的情况下，  = 0 或  =  ，则："
+  },
+  {
+    "slide": 20,
+    "text": "振动曲线"
+  },
+  {
+    "slide": 31,
+    "text": "1. 波的能量 = 振动动能 + 媒质形变势能 波峰、波谷处： 质元无形变， dE p =0; 速度为 0, dE k =0. 平衡位置处： 形变量最大 , dE p = dE pmax ; 速度最大 , dE k = dE kmax 各质元的机械能随时空变化，波动过程是伴随着能量传播。 （ 1 ）波动动能与势能同步变化（同相位）。 平衡位置处动能和势能同时达到最大； 波峰和波谷（ 位移最大 ）处动能和势能同时达到最小（为 0 ）。 最大位移 平衡位置，能量增大，接收能量； 平衡位置 最大位移 ，能量减小，输出能量。 不守恒 ！ 能量传输！ （ 2 ）对每个质元"
+  },
+  {
+    "slide": 65,
+    "text": "3. 感生电动势（ 选择题和填空题 ） 电场线都是非闭合曲线 因为感生电场的电场线就是闭合曲线"
+  },
+  {
+    "slide": 82,
+    "text": "单色平行光垂直照射单缝，在夫琅禾费单缝衍射的第四级暗纹方向上，单缝处的波阵面可以分为 __ 个半波带。 答案： 8"
+  },
+  {
+    "slide": 85,
+    "text": "一束光强为 𝑰 𝟎 的自然光，垂直入射到两个偏振化方向夹角为 45°的偏振片则透射光的光强为 ___ 𝑰 𝟎 𝟒"
+  },
+  {
+    "slide": 86,
+    "text": "一束自然光自空气入射到透明塑料的表面，入射角为 30 °时，反射光为线偏振光，则折射角为 ____ 60 °"
+  }
+];
+    const OLD_PPTS = [
+  {
+    "cat": "课程资料库：主干课件（大学物理C课件 · 全套 8 份）",
     "items": [
       {
         "ch": "绪论",
@@ -78,7 +226,7 @@
         "size": "1 MB",
         "author": "郝世明",
         "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184212&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
-        "focus": "课程框架、国际单位制（SI 7 个基本单位，注意电流 A 是基本单位、库仑 C 是导出单位）、矢量运算基础。"
+        "focus": "课程框架、国际单位制（SI 7 个基本单位，电流 A 是基本单位、库仑 C 是导出单位）、矢量运算基础。"
       },
       {
         "ch": "流体力学",
@@ -86,7 +234,7 @@
         "size": "8 MB",
         "author": "郝世明",
         "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184186&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
-        "focus": "理想流体、定常流动、连续性方程 $S_1v_1=S_2v_2$、伯努利方程、托里拆利公式、牛顿黏滞定律与泊肃叶流阻。"
+        "focus": "理想流体、定常流动、连续性方程、伯努利方程、托里拆利公式、牛顿黏滞定律与泊肃叶流阻。"
       },
       {
         "ch": "表面现象",
@@ -110,7 +258,7 @@
         "size": "6 MB",
         "author": "郝世明",
         "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184200&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
-        "focus": "毕奥-萨伐尔定律（直导线/圆弧分段叠加）、磁场高斯定理（闭合面通量为0）、安培环路定理（长直圆柱）、洛伦兹力/霍尔效应、安培力。"
+        "focus": "毕奥-萨伐尔定律（直导线/圆弧分段叠加）、磁场高斯定理（无源场）、安培环路定理（长直圆柱）、洛伦兹力/霍尔效应、安培力。"
       },
       {
         "ch": "电磁感应",
@@ -118,7 +266,7 @@
         "size": "3 MB",
         "author": "郝世明",
         "dl": "https://mooc1.chaoxing.com/coursedata/downloadData?dataId=1333184203&classId=151361906&cpi=485260328&courseId=265867118&ut=s",
-        "focus": "法拉第电磁感应定律 $\\mathcal{E}=-d\\Phi/dt$、楞次定律、动生电动势（平动/旋转棒）、涡旋电场（变化磁场激发）、自感与互感。"
+        "focus": "法拉第电磁感应定律 $\\mathcal{E}=-d\\Phi/dt$、楞次定律、动生电动势（平动/旋转棒）、涡旋电场、自感与互感。"
       },
       {
         "ch": "振动波动",
@@ -139,7 +287,7 @@
     ]
   },
   {
-    "cat": "补充专题课件（郝世明文件夹 · 3 份）",
+    "cat": "课程资料库：补充专题课件（郝世明文件夹 · 3 份）",
     "items": [
       {
         "ch": "绪论",
@@ -170,9 +318,37 @@
 ];
     let dark = JSON.parse(localStorage.getItem('u_physics_review_state_v1') || '{"dark":false}').dark;
 
+    function openImg(src) {
+      document.getElementById('lbImg').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+
     function render() {
-      const root = document.getElementById('pptRoot');
-      root.innerHTML = PPTS.map(group => `
+      document.getElementById('kpRoot').innerHTML = KEY_POINTS.map(k => `
+        <div class="kp-card">
+          <strong class="ch">🔥 ${k[0]}</strong>
+          <div>${k[1]}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('notesRoot').innerHTML = NOTES.map(n => `
+        <div class="note-card">
+          <img src="${n.img}" alt="${n.title}" onclick="openImg('${n.img}')" loading="lazy" />
+          <div class="note-cap">
+            <span>${n.title}</span>
+            <a class="btn" href="${n.img}" target="_blank">🔍 原图</a>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('slideRoot').innerHTML = SLIDES.map(s => `
+        <div class="slide-item">
+          <span class="badge" style="margin-right:6px;">第 ${s.slide} 页</span>
+          <span>${s.text}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('oldPptRoot').innerHTML = OLD_PPTS.map(group => `
         <div class="cat-title">📂 ${group.cat}</div>
         <div class="ppt-grid">
           ${group.items.map(it => `
@@ -192,8 +368,9 @@
           `).join('')}
         </div>
       `).join('');
+
       if (window.renderMathInElement) {
-        renderMathInElement(root, {
+        renderMathInElement(document.body, {
           delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
           throwOnError: false
         });
